@@ -1,0 +1,25 @@
+# Data: never committed (see data/README.md)
+data/*
+!data/README.md
+!data/SOURCES.md
+
+# Genotype / LD / large outputs
+*.bed
+*.bim
+*.fam
+*.pgen
+*.pvar
+*.psam
+*.ld
+*.vcf
+*.vcf.gz
+*.gz
+*.zip
+results/
+
+# Secrets and R session files
+.Renviron
+.env
+.Rhistory
+.RData
+.Rproj.user/
